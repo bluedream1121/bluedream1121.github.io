@@ -61,7 +61,7 @@ My primary research interest is in learning visual correspondence and its applic
   **Jongmin Lee**, _Ph.D. Thesis_, June 2024.
  -->
 
-*   Pair-Relative Partial Equivariance for Rotation-Robust Keypoint Descriptor Matching \
+*   [Pair-Relative Partial Equivariance for Rotation-Robust Keypoint Descriptor Matching](https://bluedream1121.github.io/PaSteer-WACV27/) \
   **Jongmin Lee**, in _WACV 2027_ (Round 1 accept).
 
 *   [Beyond Family Labels: A Taxonomic Ornstein–Uhlenbeck Prior for Avian 3D Shape Recovery](https://neurips.cc/virtual/2026/oral/151997) \
