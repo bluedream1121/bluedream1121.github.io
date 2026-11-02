@@ -235,6 +235,12 @@ My primary research interest is in learning visual correspondence and its applic
 
 ## Lectures
 
+* CS 53744 Machine Learning Project (Fall 2026)
+
+* CS 59162 Deep Learning (Fall 2026)
+
+* CS 59358 3D Machine Intelligence (Fall 2026)
+
 * CS 39350 Computer Vision Applications (Spring 2026)
 
 * CS 38714 Creative Design (Spring 2026)
