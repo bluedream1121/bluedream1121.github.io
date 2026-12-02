@@ -71,7 +71,7 @@ My primary research interest is in learning visual correspondence and its applic
   Yunchan Jeon\*, SooGon Kim\*, Seungwook Kim, CheolWon Lee, **Jongmin Lee**, in _NeurIPS 2026_. \
   <strong class="highlight-red">Oral Presentation</strong> (0.36% acceptance rate)
 
-*   [ProxySearch: Decoupled Inference-Time Scaling for Diffusion Models via Asymmetric Noise-Rank Transfer](https://neurips.cc/virtual/2026/loc/sydney/poster/151922) \
+*   [ProxySearch: Decoupled Inference-Time Scaling for Diffusion Models via Asymmetric Noise-Rank Transfer](https://neurips.cc/virtual/2026/loc/sydney/poster/151922) [[arXiv](https://arxiv.org/abs/2611.23929)] \
   Seungwook Kim, **Jongmin Lee**, in _NeurIPS 2026_.
 
 *   [3D Equivariant Pose Regression via Direct Wigner-D Harmonics Prediction](https://neurips.cc/virtual/2024/poster/93651) [[code](https://cvlab.postech.ac.kr/research/3D_EquiPose/)] \
