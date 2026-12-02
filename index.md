@@ -61,6 +61,9 @@ My primary research interest is in learning visual correspondence and its applic
   **Jongmin Lee**, _Ph.D. Thesis_, June 2024.
  -->
 
+*   Locate, Then Orient: Factorized Supervision for Situated Pose Retrieval in 3D Scenes \
+  Cheoloh Park, **Jongmin Lee**, in _AAAI 2027_.
+
 *   [Pair-Relative Partial Equivariance for Rotation-Robust Keypoint Descriptor Matching](https://bluedream1121.github.io/PaSteer-WACV27/) \
   **Jongmin Lee**, in _WACV 2027_ (Round 1 accept).
 
