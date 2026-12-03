@@ -61,6 +61,9 @@ My primary research interest is in learning visual correspondence and its applic
   **Jongmin Lee**, _Ph.D. Thesis_, June 2024.
  -->
 
+*   DUET: Two-Timescale State Updates for Training-Free Streaming 3D Reconstruction \
+  Vladislav Viktorovich Kim, **Jongmin Lee**, in _3DV 2027_.
+
 *   Locate, Then Orient: Factorized Supervision for Situated Pose Retrieval in 3D Scenes \
   Cheoloh Park, **Jongmin Lee**, in _AAAI 2027_.
 
